@@ -16,7 +16,7 @@ Then run `bundle`, then `bundle binstubs rubocop`.
 Then add a default `.rubocop.yml` file in the root of your application with:
 
 ```yml
-# Omakase Ruby styling for Rails
+# Hole19 base Ruby styling for Rails
 inherit_gem:
   rubocop-hole19: rubocop.yml
 
