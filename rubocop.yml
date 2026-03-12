@@ -17,6 +17,9 @@ Style/TrailingCommaInHashLiteral:
 Layout/EmptyLineBetweenDefs:
   Enabled: true
 
+Layout/EmptyLineAfterGuardClause:
+  Enabled: true
+
 Style/Send:
   Enabled: true
   Exclude:
