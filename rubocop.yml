@@ -20,6 +20,9 @@ Layout/EmptyLineBetweenDefs:
 Layout/EmptyLineAfterGuardClause:
   Enabled: true
 
+Layout/ExtraSpacing:
+  Enabled: true
+
 Style/Send:
   Enabled: true
   Exclude:
